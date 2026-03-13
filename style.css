@@ -1,0 +1,90 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+.container {
+    width: auto;
+    min-width: 436px;
+    max-width: 700px;
+    height: auto;
+    border: 2px solid #333;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(0,100,150);
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+h1 {
+    color: #eee;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: center;
+    width: auto;
+    border-bottom: 3px solid #333;
+    letter-spacing: 1px;
+
+    animation: animate 2s linear;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+
+@keyframes animate {
+    from {
+        color: rgb(238, 238, 238);
+        letter-spacing: 1px;
+    }
+
+    to {
+        color: rgb(50, 238, 238);
+        letter-spacing: 2px;
+    }
+}
+
+.plugin {
+    margin: 10px;
+    padding: 5px;
+}
+
+label {
+    color: #eee;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+span {
+    display: inline-block;
+    width: 200px;
+}
+
+input {
+    color: #333;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.button {
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+}
+
+button {
+    font-size: 1.3em;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: rgb(0,100,150);
+    background-color: #eee;
+}

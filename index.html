@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plugin's report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Plugin's Report (xss)</h1>
+        <div class="plugin">
+            <label for="slug">
+                <span>Plugin's slug:</span>
+                <input type="text" id="slug" name="slug">
+            </label>
+        </div>
+        <div class="plugin">
+            <label for="name">
+                <span>Plugin's name:</span>
+                <input type="text" id="name" name="name">
+            </label>
+        </div>
+        <div class="plugin">
+            <label for="version">
+                <span>Version:</span>
+                <input type="text" name="version" id="version">
+            </label>
+        </div>
+        <div class="plugin">
+            <label for="install">
+                <span>Install:</span>
+                <input type="text" id="install" name="install">
+            </label>
+        </div>
+        <div class="plugin">
+            <label for="shortcode-name">
+                <span>Shortcode name:</span>
+                <input type="text" id="shortcode-name" name="shortcode-name">
+            </label>
+        </div>
+        <div class="plugin">
+            <label for="shortcode">
+                <span>Shortcode:</span>
+                <input type="text" id="shortcode" name="shortcode">
+            </label>
+        </div>
+        <div class="button">
+            <button id="btn">Create report</button>
+        </div>     
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
